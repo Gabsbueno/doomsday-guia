@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Doomsday, Guia de Fã</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="burst" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#doom">Doomsday <span>guia de fã</span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#doom" data-link="doom">Doom</a>
+      <a href="#thor" data-link="thor">Thor</a>
+      <a href="#ciclope" data-link="ciclope">Ciclope</a>
+      <a href="#capitao" data-link="capitao">Capitão</a>
+      <a href="#elenco" data-link="elenco">Elenco</a>
+      <a href="#lab" data-link="lab">Laboratório</a>
+      <a href="#ordem" data-link="ordem">Ordem</a>
+      <a href="#termos" data-link="termos">Termos</a>
+      <a href="#pos" data-link="pos">Depois</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- DOOM -->
+<section class="stage hero" id="doom" data-accent="doom" data-nav="doom">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="release">Estreia no Brasil em 16 de dezembro de 2026</p>
+      <p class="release-sub">Nos EUA, a estreia é em 18 de dezembro</p>
+      <h1 class="title"><span class="pre">Vingadores</span><span class="word">Doomsday</span></h1>
+      <div class="count" role="timer" aria-label="Contagem regressiva para a estreia no Brasil">
+        <div><b data-cd="d">00</b><span>dias</span></div>
+        <div><b data-cd="h">00</b><span>horas</span></div>
+        <div><b data-cd="m">00</b><span>min</span></div>
+        <div><b data-cd="s">00</b><span>seg</span></div>
+      </div>
+      <p class="live" hidden>Em cartaz agora. Bom filme!</p>
+      <p class="lede">Os irmãos Russo, diretores de Guerra Infinita e Ultimato, voltam ao comando. Role a página para conhecer os poderes em jogo, o elenco confirmado e a ordem certa para chegar preparado.</p>
+      <a class="btn" href="#elenco">Ver o elenco</a>
+    </div>
+
+    <!-- Arte do Doom: efeito original. Para usar arte oficial licenciada, coloque uma <img> dentro de .sigil. -->
+    <figure class="sigil" data-host>
+      <svg class="rings" viewBox="-200 -200 400 400" aria-hidden="true">
+        <g class="r1"><circle r="190" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 9"/></g>
+        <g class="r2"><circle r="162" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="46 14 6 14"/></g>
+        <g class="r3" fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="-96" y="-96" width="192" height="192"/>
+          <rect x="-96" y="-96" width="192" height="192" transform="rotate(45)"/>
+          <circle r="64"/>
+        </g>
+        <circle r="6" fill="currentColor"/>
+      </svg>
+      <canvas class="fx" aria-hidden="true"></canvas>
+      <figcaption class="sr">Efeito visual de energia arcana em verde</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <h2 class="sr">Quem é o Doutor Destino</h2>
+    <p class="who">Victor von Doom governa a Latvéria com mão de ferro e domina duas coisas que raramente andam juntas: engenharia de ponta e magia. Nos quadrinhos é o grande rival de Reed Richards, o Sr. Fantástico.</p>
+    <dl class="facts">
+      <div><dt>Identidade</dt><dd>Victor von Doom</dd></div>
+      <div><dt>Reino</dt><dd>Latvéria</dd></div>
+      <div><dt>Poder</dt><dd>Ciência e magia</dd></div>
+      <div><dt>No filme</dt><dd>Robert Downey Jr.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- THOR -->
+<section class="stage" id="thor" data-accent="thor" data-nav="thor">
+  <canvas class="fx" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="name">Thor</h2>
+    <div class="copy">
+      <p class="lede">Thor Odinson é o deus do trovão e um dos heróis mais poderosos de Asgard. Ele chama tempestades, descarrega raios e ainda tem o humor de quem já viu de tudo. Chris Hemsworth está confirmado no elenco de Doomsday.</p>
+      <dl class="facts">
+        <div><dt>Origem</dt><dd>Asgard</dd></div>
+        <div><dt>Poder</dt><dd>Trovões e força divina</dd></div>
+        <div><dt>Visto em</dt><dd>Thor, Os Vingadores, Ragnarok</dd></div>
+      </dl>
+      <p class="hint">Clique na tela para chamar o trovão.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CICLOPE -->
+<section class="stage" id="ciclope" data-accent="scott" data-nav="ciclope">
+  <canvas class="fx" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="name right">Ciclope</h2>
+    <div class="copy end">
+      <p class="lede">Scott Summers lidera os X-Men e solta rajadas de energia pelos olhos. Só um visor de quartzo rubi segura o poder, e tirar o visor muda tudo. James Marsden, o Ciclope dos filmes X-Men, está no elenco.</p>
+      <dl class="facts">
+        <div><dt>Identidade</dt><dd>Scott Summers</dd></div>
+        <div><dt>Poder</dt><dd>Rajadas ópticas</dd></div>
+        <div><dt>Equipe</dt><dd>X-Men</dd></div>
+      </dl>
+      <p class="hint">Mova o cursor para mirar o raio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPITAO -->
+<section class="stage" id="capitao" data-accent="cap" data-nav="capitao">
+  <canvas class="fx" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="name"><span>Capitão</span><span>América</span></h2>
+    <div class="copy">
+      <p class="lede">O manto de Capitão América já passou por mais de uma pessoa. Steve Rogers o criou, e Sam Wilson o assumiu em Admirável Mundo Novo (2025). Força acima do normal, estratégia de campo e um escudo de vibranium. O maior poder, porém, é fazer um time inteiro acreditar.</p>
+      <dl class="facts">
+        <div><dt>Poder</dt><dd>Força, agilidade e liderança</dd></div>
+        <div><dt>Arma</dt><dd>Escudo de vibranium</dd></div>
+        <div><dt>Visto em</dt><dd>Soldado Invernal, Admirável Mundo Novo</dd></div>
+      </dl>
+      <p class="hint">Clique na tela para uma onda de impacto.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ELENCO -->
+<section class="stage cast" id="elenco" data-accent="cast" data-nav="elenco">
+  <div class="wrap">
+    <h2 class="section-title">Quem está no filme</h2>
+    <p class="lede narrow">Personagens confirmados pela Disney até agora, organizados por grupo. Escolha uma aba, abra um grupo e toque em um personagem para ver os detalhes e soltar o poder dele.</p>
+    <div class="tabs" role="tablist" aria-label="Tipo de personagem"></div>
+    <div class="groups" id="groups" role="tabpanel"></div>
+    <noscript><p class="lede">Ative o JavaScript para explorar o elenco.</p></noscript>
+  </div>
+</section>
+
+<!-- LABORATORIO -->
+<section class="stage lab" id="lab" data-accent="lab" data-nav="lab">
+  <div class="wrap">
+    <h2 class="section-title">Laboratório de poderes</h2>
+    <p class="lede narrow">Dois brinquedos para testar. Um mostra como é mudar de tamanho com as Partículas Pym. O outro descobre qual personagem combina com você.</p>
+    <div class="lab-grid">
+
+      <article class="toy pym">
+        <h3>Escala Pym</h3>
+        <p class="toy-text">Mexe no controle e veja o herói encolher ou crescer. Pequeno o bastante, ele chega ao tamanho de uma formiga, de um vírus, de um átomo e entra no Reino Quântico.</p>
+        <div class="pym-stage"><canvas id="pym-canvas" role="img" aria-label="Um herói de tamanho variável ao lado de objetos como formiga, árvore e prédio"></canvas></div>
+        <div class="pym-bar">
+          <label for="pym-range" class="sr">Tamanho do herói</label>
+          <input type="range" id="pym-range" min="0" max="1000" value="880" step="1">
+          <div class="pym-read"><b id="pym-h">1,75 m</b><span id="pym-x">tamanho normal</span></div>
+          <p class="pym-near" id="pym-near"></p>
+          <div class="pym-presets" id="pym-presets"></div>
+        </div>
+      </article>
+
+      <article class="toy" id="quiz">
+        <h3>Qual personagem é você?</h3>
+        <div class="quiz-body"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ORDEM -->
+<section class="stage order-sec" id="ordem" data-accent="doom" data-nav="ordem">
+  <div class="wrap">
+    <h2 class="section-title">A ordem para assistir</h2>
+    <p class="lede narrow">Ordem de lançamento, que também é a melhor ordem de história. Sem spoilers: cada item diz só por que ele importa para Doomsday e quais personagens confirmados aparecem nele.</p>
+
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Filtrar lista">
+        <button type="button" id="f-core" aria-pressed="true">Essenciais</button>
+        <button type="button" id="f-all" aria-pressed="false">Lista completa</button>
+      </div>
+      <div class="prog">
+        <span id="prog-text">0 de 0 vistos</span>
+        <div class="bar" aria-hidden="true"><i id="prog-bar"></i></div>
+      </div>
+    </div>
+
+    <ol class="order" id="order">
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2012</span> Os Vingadores <small>Filme</small></h3><p>A equipe se forma pela primeira vez. Thor e Loki dividem a tela.</p><p class="ties">Ligação com o filme: Thor e Loki</p></div>
+        <label class="seen"><input type="checkbox" data-key="vingadores-2012" aria-label="Marcar Os Vingadores como visto"></label>
+      </li>
+      <li class="step" data-core="0">
+        <div><h3><span class="year">2014</span> Capitão América: O Soldado Invernal <small>Filme</small></h3><p>Mostra o que o manto do Capitão significa e por que a confiança do time importa.</p><p class="ties">Ligação com o filme: Steve Rogers, Sam Wilson e Bucky</p></div>
+        <label class="seen"><input type="checkbox" data-key="soldado-invernal-2014" aria-label="Marcar O Soldado Invernal como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2018</span> Vingadores: Guerra Infinita <small>Filme</small></h3><p>A ameaça cósmica que testou todos os heróis ao mesmo tempo.</p><p class="ties">Ligação com o filme: Thor, Steve Rogers, Sam Wilson, Bucky, Shuri e M'Baku</p></div>
+        <label class="seen"><input type="checkbox" data-key="guerra-infinita-2018" aria-label="Marcar Guerra Infinita como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2019</span> Vingadores: Ultimato <small>Filme</small></h3><p>Fecha a saga anterior e deixa as bases de tudo que vem depois.</p><p class="ties">Ligação com o filme: Thor, Steve Rogers, Sam Wilson, Scott Lang, Cassie, Peggy, Bucky e Loki</p></div>
+        <label class="seen"><input type="checkbox" data-key="ultimato-2019" aria-label="Marcar Ultimato como visto"></label>
+      </li>
+      <li class="step" data-core="0">
+        <div><h3><span class="year">2021</span> WandaVision <small>Série</small></h3><p>Ajuda a entender como a magia funciona no MCU.</p><p class="ties">Ligação com o filme: contexto de magia e multiverso</p></div>
+        <label class="seen"><input type="checkbox" data-key="wandavision-2021" aria-label="Marcar WandaVision como visto"></label>
+      </li>
+      <li class="step" data-core="0">
+        <div><h3><span class="year">2021</span> Shang-Chi e a Lenda dos Dez Anéis <small>Filme</small></h3><p>Apresenta o herói de artes marciais e o poder dos Dez Anéis.</p><p class="ties">Ligação com o filme: Shang-Chi</p></div>
+        <label class="seen"><input type="checkbox" data-key="shang-chi-2021" aria-label="Marcar Shang-Chi como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2021</span> Loki <small>Série</small></h3><p>Apresenta o multiverso de forma clara, com o próprio Loki no centro.</p><p class="ties">Ligação com o filme: Loki e o multiverso</p></div>
+        <label class="seen"><input type="checkbox" data-key="loki-2021" aria-label="Marcar Loki como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2022</span> Doutor Estranho no Multiverso da Loucura <small>Filme</small></h3><p>O multiverso vira regra do jogo, e a magia ganha peso de verdade.</p><p class="ties">Ligação com o filme: multiverso e magia</p></div>
+        <label class="seen"><input type="checkbox" data-key="doutor-estranho-2022" aria-label="Marcar Doutor Estranho no Multiverso da Loucura como visto"></label>
+      </li>
+      <li class="step" data-core="0">
+        <div><h3><span class="year">2022</span> Pantera Negra: Wakanda para Sempre <small>Filme</small></h3><p>Mostra o reino de Wakanda de luto e apresenta o povo de Talokan.</p><p class="ties">Ligação com o filme: Shuri, M'Baku, Namor e Namora</p></div>
+        <label class="seen"><input type="checkbox" data-key="wakanda-2022" aria-label="Marcar Wakanda para Sempre como visto"></label>
+      </li>
+      <li class="step" data-core="0">
+        <div><h3><span class="year">2023</span> Homem-Formiga e a Vespa: Quantumania <small>Filme</small></h3><p>Mostra o tamanho das ameaças que o multiverso pode trazer.</p><p class="ties">Ligação com o filme: Scott Lang e Cassie Lang</p></div>
+        <label class="seen"><input type="checkbox" data-key="quantumania-2023" aria-label="Marcar Quantumania como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2024</span> Deadpool &amp; Wolverine <small>Filme</small></h3><p>Cruza o universo dos X-Men com o resto do MCU, algo que Doomsday leva adiante.</p><p class="ties">Ligação com o filme: Gambit e o encontro com os mutantes</p></div>
+        <label class="seen"><input type="checkbox" data-key="deadpool-wolverine-2024" aria-label="Marcar Deadpool e Wolverine como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2025</span> Capitão América: Admirável Mundo Novo <small>Filme</small></h3><p>Sam Wilson assume o manto e encara o primeiro grande teste como Capitão.</p><p class="ties">Ligação com o filme: Sam Wilson e Joaquin Torres</p></div>
+        <label class="seen"><input type="checkbox" data-key="admiravel-mundo-novo-2025" aria-label="Marcar Admirável Mundo Novo como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2025</span> Thunderbolts* <small>Filme</small></h3><p>Um time de anti-heróis que também aparece no elenco de Doomsday.</p><p class="ties">Ligação com o filme: Yelena, Bucky, John Walker, Guardião Vermelho, Fantasma e Sentry</p></div>
+        <label class="seen"><input type="checkbox" data-key="thunderbolts-2025" aria-label="Marcar Thunderbolts como visto"></label>
+      </li>
+      <li class="step" data-core="1">
+        <div><h3><span class="year">2025</span> Quarteto Fantástico: Primeiros Passos <small>Filme</small></h3><p>Apresenta a família de heróis que chega a Doomsday, incluindo Reed Richards.</p><p class="ties">Ligação com o filme: Reed, Sue, Johnny e Ben</p></div>
+        <label class="seen"><input type="checkbox" data-key="quarteto-fantastico-2025" aria-label="Marcar Quarteto Fantástico como visto"></label>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- TERMOS -->
+<section class="stage terms" id="termos" data-accent="cast" data-nav="termos">
+  <div class="wrap">
+    <h2 class="section-title">Termos para saber</h2>
+    <div class="term-list">
+      <details><summary>Multiverso</summary><p>Vários universos existindo ao mesmo tempo, cada um com suas próprias versões de personagens e acontecimentos.</p></details>
+      <details><summary>Variante</summary><p>Uma versão alternativa de um personagem, vinda de outra linha do tempo ou de outro universo.</p></details>
+      <details><summary>Vibranium</summary><p>Metal raríssimo, associado a Wakanda, que absorve vibrações. É usado no escudo do Capitão América e em trajes de tecnologia avançada.</p></details>
+      <details><summary>Partículas Pym</summary><p>Descobertas por Hank Pym, alteram a distância entre os átomos e permitem encolher ou crescer. É o que Scott Lang usa.</p></details>
+      <details><summary>Latvéria</summary><p>Pequeno país fictício da Europa, governado por Victor von Doom.</p></details>
+      <details><summary>S.H.I.E.L.D.</summary><p>Agência de inteligência e segurança que reúne e apoia heróis. Peggy Carter ajudou a fundá-la.</p></details>
+      <details><summary>Mutante</summary><p>Pessoa que nasce com um gene especial que dá poderes. É o caso dos X-Men.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- POS-CREDITOS -->
+<section class="stage post" id="pos" data-accent="post" data-nav="pos">
+  <div class="wrap">
+    <p class="post-tag">Cena pós-créditos</p>
+
+    <div class="credits" id="credits" role="region" aria-label="Créditos">
+      <div class="credits-roll" id="credits-roll">
+        <h3>Doomsday, Guia de Fã</h3>
+        <p>Um projeto de estudo de front-end</p>
+        <h3>Estrelando</h3>
+        <p>Robert Downey Jr. como Doutor Destino</p>
+        <p>Chris Hemsworth, Pedro Pascal, Florence Pugh</p>
+        <p>Anthony Mackie, Paul Rudd, Letitia Wright</p>
+        <p>Patrick Stewart, Ian McKellen e muitos outros</p>
+        <h3>Efeitos visuais</h3>
+        <p>Canvas 2D e muita matemática</p>
+        <p>Raios por deslocamento do ponto médio</p>
+        <p>Escala Pym com logaritmos</p>
+        <h3>Desenvolvimento</h3>
+        <p>Gabriel de Meireles Bueno</p>
+        <h3>Fontes de pesquisa</h3>
+        <p>Disney+, Omelete e SuperHeroHype</p>
+        <h3>Nenhum herói foi desenhado</h3>
+        <p>Todas as artes são efeitos originais em código</p>
+        <h3>Fique até o fim</h3>
+      </div>
+    </div>
+    <p class="skip-wrap"><button type="button" class="ghostbtn" id="skip">Pular créditos</button></p>
+
+    <div class="stinger" id="stinger" hidden>
+      <canvas id="city" role="img" aria-label="Cidade à noite. Clique para lançar teias."></canvas>
+      <p class="egg" id="egg" hidden>Você sentiu o formigamento? Seu amigo da vizinhança passou por aqui.</p>
+      <div class="st-copy">
+        <h2 class="section-title">E o que vem depois?</h2>
+        <p class="lede">Depois de Doomsday, a saga continua em <b>Avengers: Secret Wars</b>, com estreia marcada para 17 de dezembro de 2027.</p>
+        <p class="lede">E o amigo da vizinhança? <b>Spider-Man: Brand New Day</b> estreou em 31 de julho de 2026. Ele ainda não aparece na lista oficial de Doomsday, então qualquer participação é palpite de fã. Ninguém sabe, e é isso que torna a cena pós-créditos tão boa.</p>
+        <p class="hint">Clique na cidade para lançar uma teia. Mova o mouse rápido para sentir o sentido de perigo. Lance três teias para achar o segredo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Projeto de fã, sem fins lucrativos. Não é afiliado nem endossado pela Marvel ou pela Disney. Personagens e marcas pertencem aos seus donos. Todas as artes desta página são efeitos originais feitos em código, não material oficial.</p>
+    <p>Datas e elenco conforme divulgado até 01/12/2026 e sujeitos a mudança: Brasil em 16/12 e EUA em 18/12. Lista de elenco baseada na <a href="https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters" target="_blank" rel="noopener">página da Disney+</a>.</p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
